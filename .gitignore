@@ -1,0 +1,39 @@
+# Build artifacts
+target/
+.libs/
+*.o
+demo-server
+demo-client
+
+# Leiningen
+.lein-deps-sum
+.lein-failures
+.lein-plugins
+.lein-repl-history
+pom.xml
+pom.xml.asc
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary and runtime files
+tmp/
+results/
+demo_db/
+*.log
+.nrepl-port
+
+# Java
+*.class
+*.jar
+*.war
+
+# OS
+.DS_Store
+Thumbs.db
+
